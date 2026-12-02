@@ -1,5 +1,5 @@
 # Use official Rust image for building
-FROM --platform=linux/amd64 rust:1.75 as builder
+FROM --platform=linux/amd64 rust:1.92-bookworm AS builder
 
 WORKDIR /usr/src/app
 

@@ -26,6 +26,7 @@ pub async fn run_api() -> Result<()> {
 
         App::new()
             .wrap(Logger::default())
+            .app_data(web::JsonConfig::default().limit(64 * 1024))
             .app_data(state.clone())
             .service(info)
             .service(
